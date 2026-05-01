@@ -1,0 +1,8 @@
+@num j = 10;
+
+if(j > 10){
+    print("top");
+}
+else{
+    print("menor");
+}
